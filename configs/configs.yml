@@ -1,0 +1,55 @@
+dataset1:
+  columns:
+  - Drug
+  - Y
+  dataset_name: Solubility_AqSolDB
+  path: data/aqsol
+  model_config_dir: configs/aqsol/models
+  task: regression
+dataset2:
+  columns:
+  - Drug
+  - Y
+  dataset_name: HIV
+  path: data/hiv
+  task: classification
+dataset3:
+  columns:
+  - Drug
+  - Y
+  dataset_name: BBB_Martins
+  path: data/bbb
+  model_config_dir: configs/bbb/models
+  task: classification
+dataset4:
+  columns:
+  - Drug
+  - Y
+  dataset_name: Tox21
+  path: data/tox
+  model_config_dir: configs/tox/models
+  task: classification
+dataset5:
+  columns:
+  - Drug
+  - Y
+  dataset_name: CYP3A4_Veith
+  path: data/cyp
+  model_config_dir: configs/cyp/models
+  task: classification
+dataset6:
+  columns:
+  - Drug
+  - Y
+  dataset_name: Lipophilicity_AstraZeneca
+  path: data/lip
+  model_config_dir: configs/lip/models
+  task: regression
+dataset7:
+  columns:
+  - Drug
+  - Y
+  dataset_name: Caco2_Wang
+  path: data/caco2
+  model_config_dir: configs/caco2/models
+  task: regression

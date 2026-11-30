@@ -1,0 +1,11 @@
+{
+  "scheduler": {
+    "name": "StepLR",
+    "step_size": 30,
+    "gamma": 0.5
+  },
+  "early_stopping": {
+    "patience": 15,
+    "min_delta": 0.0
+  }
+}

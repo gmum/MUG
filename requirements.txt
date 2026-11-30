@@ -1,0 +1,12 @@
+# Core workflow; Python 3.11. 
+torch==2.7.1
+torch-geometric==2.5.0
+PyTDC==0.4.1
+rdkit-pypi==2022.9.5
+numpy==1.26.4
+pandas==2.2.1
+PyYAML==6.0.3
+scikit-learn==1.9.0
+scipy==1.17.1
+matplotlib==3.11.0
+tqdm==4.66.2

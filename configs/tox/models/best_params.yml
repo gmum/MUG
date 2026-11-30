@@ -1,0 +1,7 @@
+lr: 0.005
+batch_size: 64
+layers_num: 3
+model_dim: [256, 256, 256]
+dropout_rate: [0.3, 0.3, 0.3]
+weight_decay: 0.0005
+epochs_num: 300
