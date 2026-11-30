@@ -1,10 +1,9 @@
 # Molecular Uncertainty Gradients: Exact Decomposition of Predictive Variance Onto Molecular Substructures
 
-![Molecular Uncertainty Gradients workflow](images/mug-graphical-abstract.png)
-
-## Abstract
+<img src="images/mug-graphical-abstract.png" alt="Molecular Uncertainty Gradients workflow" align="right" width="50%" hspace="12">
 
 Most explainability methods for molecular property prediction target predictions rather than uncertainty. Techniques for localizing predictive uncertainty to specific substructures remain comparatively underdeveloped, limiting our ability to identify which substructures drive uncertainty and which chemical patterns the model has not learned reliably. We present Molecular Uncertainty Gradients (MUG), a method that distributes a model's epistemic uncertainty, estimated as the variance across ensemble predictions, over the atoms of a molecule. By differentiating this variance with respect to intermediate atom representations, MUG computes signed atom-level contributions. Under the assumptions stated in the paper, multiplying these contributions by T/2 gives an exact decomposition of the predictive variance, where T is the number of stochastic forward passes. These attributions can be aggregated over any group of atoms using a single backward pass. MUG requires no retraining and works with the dropout-based uncertainty estimates already standard in practice. We show that MUG localizes uncertainty to molecular substructures absent from the training data. Across six molecular property prediction benchmarks, MUG achieves the highest mean occlusion-controlled fidelity in both the regression and classification comparisons. Crucially, masking the features of its highest-ranked atoms reduces model uncertainty substantially more than masking other fragments. We further demonstrate that MUG’s fragment-level uncertainty attributions can guide iterative library design toward compounds with favorable docking scores. Together, these results establish MUG as a complete and faithful approach to localizing predictive uncertainty, with practical applications in uncertainty-guided molecular design.
+<br clear="right">
 
 ## Setup
 
